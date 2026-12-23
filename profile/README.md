@@ -40,7 +40,7 @@
 | 仓库 | 说明 |
 | --- | --- |
 | [`farfarfun-skill--project-manager`](https://github.com/farfarfun-skills/farfarfun-skill--project-manager) | 面向 AI Agent 的项目治理 Skill，覆盖仓库结构、研发全生命周期门禁、README 与 Topics 审计 |
-| [`farfarfun-skill--engineering`](https://github.com/farfarfun-skills/farfarfun-skill--engineering) | Flutter 与 Rust 应用架构、语言开发规范、服务发布、Bash 与多仓编排 |
+| [`farfarfun-skill--engineering`](https://github.com/farfarfun-skills/farfarfun-skill--engineering) | 通用三层应用架构、语言开发规范、服务发布、Bash 与多仓编排 |
 | [`farfarfun-skill--paperclip-governance`](https://github.com/farfarfun-skills/farfarfun-skill--paperclip-governance) | Paperclip 平台专属治理 Skill，覆盖执行隔离与任务协调 |
 
 > 各 Skill 的适用范围与选择建议，参见源头组织的路由表 [`skill-router`](https://github.com/farfarfun-skill/.github/blob/master/docs/skill-router.md)。

@@ -9,10 +9,10 @@
 
 ## 📚 farfarfun-skills
 
-[farfarfun](https://github.com/farfarfun) 的 **Skills 聚合镜像**子组织，汇集以下两类来源（共 27 个公开仓库），每小时与上游对齐，并统一镜像至 Gitee：
+[farfarfun](https://github.com/farfarfun) 的 **Skills 聚合镜像**子组织，汇集以下两类来源，每小时与上游对齐，并统一镜像至 Gitee：
 
 - **社区 Skill 的 fork（21 个）** —— 来自 Anthropic、Vercel Labs、Addy Osmani、Andrew Ng Context Hub、Matt Pocock 等社区维护的优质项目
-- **farfarfun 自研 Skill 的镜像（4 个）** —— 以 `farfarfun-skill--` 为名称前缀，权威源头位于 [farfarfun-skill](https://github.com/farfarfun-skill)
+- **farfarfun 自研 Skill 的镜像（3 个）** —— 以 `farfarfun-skill--` 为名称前缀，权威源头位于 [farfarfun-skill](https://github.com/farfarfun-skill)
 
 > ⚠️ 本组织的 Skill 仓库**均以 fork 关系接入，仅作只读镜像用途，不接受 PR**。修改社区项目请提交至各自上游；修改 farfarfun 自研 Skill 请前往 [farfarfun-skill](https://github.com/farfarfun-skill)。
 
@@ -22,7 +22,7 @@
 
 | 需求 | 解决方式 |
 | --- | --- |
-| 批量安装 Skill，无需逐一查找仓库 | 25 个 Skill 镜像集中于同一组织，通过 `fundeploy tool skills-sync install all` 一键获取 |
+| 批量安装 Skill，无需逐一查找仓库 | 各 Skill 镜像集中于同一组织，通过 `fundeploy tool skills-sync install all` 一键获取 |
 | 持续跟进上游更新，避免手工 `git pull` | [`action-daily`](https://github.com/farfarfun-skills/action-daily) 每小时调用 [`farfarfun-action/sync-forks`](https://github.com/farfarfun-action/sync-forks) 同步全部含 `--` 的 fork |
 | 防止 fork 自带的 workflow 消耗额度 | `action-daily` 每日自动禁用除自身外所有仓库的 Actions workflow |
 | 国内网络访问 GitHub 不稳定 | [`farfarfun/action-daily`](https://github.com/farfarfun/action-daily) 将本组织全部仓库统一镜像至 [gitee.com/farfarfun-skills](https://gitee.com/farfarfun-skills)，`skills-sync` 默认从 Gitee 拉取 |
@@ -33,18 +33,17 @@
 
 ## 📦 仓库列表
 
-### farfarfun 自研（镜像，4 个）
+### farfarfun 自研（镜像，3 个）
 
-源头位于 [farfarfun-skill](https://github.com/farfarfun-skill)，不含 `skills/` 目录的源头仓库（`publish-skill`、`skill-router`、`.github`）不在镜像范围内：
+源头位于 [farfarfun-skill](https://github.com/farfarfun-skill)，不含 `skills/` 目录的源头仓库（`.github`）不在镜像范围内：
 
 | 仓库 | 说明 |
 | --- | --- |
 | [`farfarfun-skill--project-manager`](https://github.com/farfarfun-skills/farfarfun-skill--project-manager) | 面向 AI Agent 的项目治理 Skill，覆盖仓库结构、研发全生命周期门禁、README 与 Topics 审计 |
-| [`farfarfun-skill--service-governance`](https://github.com/farfarfun-skills/farfarfun-skill--service-governance) | 服务工程规范 Skill，覆盖发布治理、Bash 生命周期与多仓库子模块编排 |
-| [`farfarfun-skill--lang-spec-hub`](https://github.com/farfarfun-skills/farfarfun-skill--lang-spec-hub) | 面向 AI 编码代理的多语言开发规范 Skill（Python、Java 等） |
+| [`farfarfun-skill--engineering`](https://github.com/farfarfun-skills/farfarfun-skill--engineering) | Flutter 与 Rust 应用架构、语言开发规范、服务发布、Bash 与多仓编排 |
 | [`farfarfun-skill--paperclip-governance`](https://github.com/farfarfun-skills/farfarfun-skill--paperclip-governance) | Paperclip 平台专属治理 Skill，覆盖执行隔离与任务协调 |
 
-> 各 Skill 的适用范围与选择建议，参见源头组织的路由表 [`skill-router`](https://github.com/farfarfun-skill/skill-router)。
+> 各 Skill 的适用范围与选择建议，参见源头组织的路由表 [`skill-router`](https://github.com/farfarfun-skill/.github/blob/master/docs/skill-router.md)。
 
 ### 社区 fork（21 个）
 
